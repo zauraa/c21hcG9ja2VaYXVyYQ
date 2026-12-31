@@ -12,41 +12,45 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Zaura =====
-[1]Zaura       |10:29:33 | 30-12-2026| login OK @myzauraa | score=5130 rank=796
-[1]Zaura       |10:29:33 | 30-12-2026| serverTime=2026-12-30T10:29:32.000Z local=2026-12-30T10:29:33.203Z
+[1]Zaura       |10:28:22 | 31-12-2026| login OK @myzauraa | score=5190 rank=776
+[1]Zaura       |10:28:22 | 31-12-2026| serverTime=2026-12-31T10:28:22.000Z local=2026-12-31T10:28:22.742Z
 --> [1]Zaura menjalankan: Claim Daily
-[1]Zaura       |10:29:34 | 30-12-2026| daily: OK +10 poin score=5140
---> [1]Zaura menjalankan: Auto All Tasks (4 pending)
-[1]Zaura       |10:29:36 | 30-12-2026| [1/4] be7ac4e7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/myzauraa/status/2138220470860162005
-[1]Zaura       |10:29:36 | 30-12-2026| delay 10s...
-[1]Zaura       |10:29:47 | 30-12-2026| [2/4] b95dcff5 (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565
-[1]Zaura       |10:29:47 | 30-12-2026| delay 10s...
-[1]Zaura       |10:29:58 | 30-12-2026| [3/4] 6ad47d7e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/myzauraa/status/2138220693319638201
-[1]Zaura       |10:29:58 | 30-12-2026| delay 10s...
-[1]Zaura       |10:30:09 | 30-12-2026| [4/4] a6aa50c6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":20,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/myzauraa/status/2138220781559986023
-[1]Zaura       |10:30:09 | 30-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Zaura       |10:30:10 | 30-12-2026| [1/1] be7ac4e7 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138152786185658 | proof=https://x.com/myzauraa/status/2138220765378828784
+[1]Zaura       |10:28:24 | 31-12-2026| daily: OK +10 poin score=5200
+--> [1]Zaura menjalankan: Auto All Tasks (6 pending)
+[1]Zaura       |10:28:25 | 31-12-2026| [1/6] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/myzauraa/status/2138582617100710672
+[1]Zaura       |10:28:25 | 31-12-2026| delay 10s...
+[1]Zaura       |10:28:37 | 31-12-2026| [2/6] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/myzauraa/status/2138582477053302812
+[1]Zaura       |10:28:37 | 31-12-2026| delay 10s...
+[1]Zaura       |10:28:49 | 31-12-2026| [3/6] 27da4ad6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/myzauraa/status/2138582702293900827
+[1]Zaura       |10:28:49 | 31-12-2026| delay 10s...
+[1]Zaura       |10:29:00 | 31-12-2026| [4/6] 43e1f4f2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/myzauraa/status/2138582915479168335
+[1]Zaura       |10:29:00 | 31-12-2026| delay 10s...
+[1]Zaura       |10:29:12 | 31-12-2026| [5/6] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/myzauraa/status/2138582879401885376
+[1]Zaura       |10:29:12 | 31-12-2026| delay 10s...
+[1]Zaura       |10:29:24 | 31-12-2026| [6/6] 9b749cf7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/myzauraa/status/2138582797395814587
+[1]Zaura       |10:29:24 | 31-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Zaura       |10:29:25 | 31-12-2026| [1/1] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138565773442585 | proof=https://x.com/myzauraa/status/2138582876859096068
 --> [1]Zaura menjalankan: Watch Anime
-[1]Zaura       |10:30:10 | 30-12-2026| watch: semua video sudah completed
+[1]Zaura       |10:29:25 | 31-12-2026| watch: semua video sudah completed
 --> [1]Zaura menjalankan: Read Article
-[1]Zaura       |10:30:11 | 30-12-2026| news: 38/38 artikel selesai dibaca
-[1]Zaura       |10:30:12 | 30-12-2026| mint eligibility: {"userId":"1717373209455230976","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zaurarastanty","status":"submitted","revision":"d41b7592-150c-4816-a469-c4fd9bf2
-[1]Zaura       |10:30:12 | 30-12-2026| news: semua artikel sudah dibaca
+[1]Zaura       |10:29:27 | 31-12-2026| news: 38/38 artikel selesai dibaca
+[1]Zaura       |10:29:27 | 31-12-2026| mint eligibility: {"userId":"1717373209455230976","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zaurarastanty","status":"submitted","revision":"d41b7592-150c-4816-a469-c4fd9bf2
+[1]Zaura       |10:29:27 | 31-12-2026| news: semua artikel sudah dibaca
 --> [1]Zaura menjalankan: Quiz Anime
 --> [1]Zaura menjalankan: Music Missions (realtime, bisa lama!)
-[1]Zaura       |10:30:13 | 30-12-2026| music: kedua misi sudah tercapai, stop
-[1]Zaura       |10:30:14 | 30-12-2026| mission music-listens-10: sudah diklaim
-[1]Zaura       |10:30:14 | 30-12-2026| mission music-minutes-30: sudah diklaim
-[1]Zaura       |10:30:14 | 30-12-2026| mission anime-completed-3: sudah diklaim
+[1]Zaura       |10:29:29 | 31-12-2026| music: kedua misi sudah tercapai, stop
+[1]Zaura       |10:29:29 | 31-12-2026| mission music-listens-10: sudah diklaim
+[1]Zaura       |10:29:29 | 31-12-2026| mission music-minutes-30: sudah diklaim
+[1]Zaura       |10:29:29 | 31-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Zaura menjalankan: Claim Missions
-[1]Zaura       |10:30:14 | 30-12-2026| mission music-listens-10: sudah diklaim
-[1]Zaura       |10:30:14 | 30-12-2026| mission music-minutes-30: sudah diklaim
-[1]Zaura       |10:30:14 | 30-12-2026| mission anime-completed-3: sudah diklaim
+[1]Zaura       |10:29:29 | 31-12-2026| mission music-listens-10: sudah diklaim
+[1]Zaura       |10:29:29 | 31-12-2026| mission music-minutes-30: sudah diklaim
+[1]Zaura       |10:29:29 | 31-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Zaura menjalankan: Check Eligibility
 
 --- eligibility [1]Zaura ---
-  @myzauraa | score=5130 rank=796
-  tasks    [#######-------------] 2/6
+  @myzauraa | score=5190 rank=776
+  tasks    [#########-----------] 5/11
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -57,17 +61,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Zaura menjalankan: Read Manga
-[1]Zaura       |10:30:16 | 30-12-2026| manga: 0/13 chapter belum completed
+[1]Zaura       |10:29:31 | 31-12-2026| manga: 0/13 chapter belum completed
 --> [1]Zaura menjalankan: Get Gift
-[1]Zaura       |10:30:17 | 30-12-2026| gift: 3/12 belum diterima
-[1]Zaura       |10:30:18 | 30-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Zaura       |10:30:20 | 30-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Zaura       |10:30:22 | 30-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Zaura       |10:29:33 | 31-12-2026| gift: 3/12 belum diterima
+[1]Zaura       |10:29:34 | 31-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Zaura       |10:29:36 | 31-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Zaura       |10:29:39 | 31-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Zaura menjalankan: Setup Profile
-[1]Zaura       |10:30:25 | 30-12-2026| profile: bio="https://x.com/myzauraa" fav=kagura rewardAt=1791687777
-[1]Zaura       |10:30:25 | 30-12-2026| profile: bonus sudah diklaim, skip
+[1]Zaura       |10:29:41 | 31-12-2026| profile: bio="https://x.com/myzauraa" fav=kagura rewardAt=1791687777
+[1]Zaura       |10:29:41 | 31-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Zaura menjalankan: Bind Wallet
-[1]Zaura       |10:30:25 | 30-12-2026| wallet: sudah terikat Ciz9q1C2K2... (solana)
+[1]Zaura       |10:29:42 | 31-12-2026| wallet: sudah terikat Ciz9q1C2K2... (solana)
 
 == RINGKASAN ==
-- Zaura: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Zaura: daily=claimed | tasks OK 7/7 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
